@@ -34,7 +34,7 @@ const SITE_DATA = {
 
   // ----- Hero -----
   hero: {
-    eyebrow: "Homemade • Family-made • Alfonso, Cavite",
+    eyebrow: "Since 2017 • Homemade • Alfonso, Cavite",
     title: "The Best-Tasting Baked Mac & Lasagna in Alfonso.",
     subtitle:
       "Made with love, packed with cheesy goodness, and created to make every bite worth drooling over.",
