@@ -3,6 +3,7 @@
 !assets/*.png
 !images/*.png
 !images/testi/*.png
+!images/opt/*.png
 mob_*.png
 why_*.png
 foot*.png
