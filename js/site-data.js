@@ -40,7 +40,9 @@ const SITE_DATA = {
       "Made with love, packed with cheesy goodness, and created to make every bite worth drooling over.",
     primaryCta: { label: "Order Now", href: "https://m.me/droolymacaroni" },
     secondaryCta: { label: "Explore Our Products", href: "#products" },
-    image: "images/main-image-v2.jpg",
+    image: "images/main-image-v2.jpg",
+    // Optimized social-share card (absolute URL: scrapers need it)
+    ogImage: "https://droolymacaroni.com/images/opt/hero-og.jpg",
     imageAlt: "Drooly Macaroni baked macaroni and cheese in a foil tray, golden and bubbly.",
     badges: [
       "Family recipe",
@@ -239,3 +241,66 @@ const SITE_DATA = {
 
 // Expose globally (no modules, so file:// works without a server).
 window.SITE_DATA = SITE_DATA;
+
+/* ---------------------------------------------------------------------
+   Responsive image manifest  (GENERATED - do not hand-edit)
+   ---------------------------------------------------------------------
+   Every `image:` path above resolves to an entry here: optimized fallback
+   file, WebP srcset, `sizes` hint and intrinsic width/height. main.js
+   builds <picture> markup from it, so phones download small files and
+   retina screens still get a sharp one.
+   Regenerate with:  python scripts/optimize-images.py
+   --------------------------------------------------------------------- */
+window.IMAGE_MANIFEST = {
+  "images/about-us.png": { fallback: "images/opt/about-us-1120.jpg", srcset: "images/opt/about-us-560.webp 560w, images/opt/about-us-1120.webp 1120w", sizes: "(min-width: 980px) 526px, (min-width: 760px) 46vw, 92vw", width: 1120, height: 792 },
+  "images/bakemac-tray-new.png": { fallback: "images/opt/bakemac-tray-1200.jpg", srcset: "images/opt/bakemac-tray-400.webp 400w, images/opt/bakemac-tray-800.webp 800w, images/opt/bakemac-tray-1200.webp 1200w", sizes: "(min-width: 980px) 534px, (min-width: 760px) 47vw, 92vw", width: 1200, height: 1200 },
+  "images/bakemac-tub-new.png": { fallback: "images/opt/bakemac-tub-1200.jpg", srcset: "images/opt/bakemac-tub-400.webp 400w, images/opt/bakemac-tub-800.webp 800w, images/opt/bakemac-tub-1200.webp 1200w", sizes: "(min-width: 980px) 534px, (min-width: 760px) 47vw, 92vw", width: 1200, height: 1200 },
+  "images/lasagna-tray-new.png": { fallback: "images/opt/lasagna-tray-1200.jpg", srcset: "images/opt/lasagna-tray-400.webp 400w, images/opt/lasagna-tray-800.webp 800w, images/opt/lasagna-tray-1200.webp 1200w", sizes: "(min-width: 980px) 534px, (min-width: 760px) 47vw, 92vw", width: 1200, height: 1200 },
+  "images/lasagna-tub-new.png": { fallback: "images/opt/lasagna-tub-1200.jpg", srcset: "images/opt/lasagna-tub-400.webp 400w, images/opt/lasagna-tub-800.webp 800w, images/opt/lasagna-tub-1200.webp 1200w", sizes: "(min-width: 980px) 534px, (min-width: 760px) 47vw, 92vw", width: 1200, height: 1200 },
+  "images/main-image-v2.jpg": { fallback: "images/opt/hero-1600.jpg", srcset: "images/opt/hero-640.webp 640w, images/opt/hero-1080.webp 1080w, images/opt/hero-1600.webp 1600w", sizes: "(min-width: 980px) 500px, (min-width: 760px) 45vw, 92vw", width: 1600, height: 1600 },
+  "images/main-logo.png": { fallback: "images/opt/logo-520.png", srcset: "images/opt/logo-260.webp 260w, images/opt/logo-390.webp 390w, images/opt/logo-520.webp 520w", sizes: "(min-width: 480px) 215px, 190px", width: 520, height: 368 },
+  "images/testi/1.png": { fallback: "images/opt/testi/1-760.jpg", srcset: "images/opt/testi/1-380.webp 380w, images/opt/testi/1-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/10.png": { fallback: "images/opt/testi/10-760.jpg", srcset: "images/opt/testi/10-380.webp 380w, images/opt/testi/10-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/11.png": { fallback: "images/opt/testi/11-760.jpg", srcset: "images/opt/testi/11-380.webp 380w, images/opt/testi/11-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/12.png": { fallback: "images/opt/testi/12-760.jpg", srcset: "images/opt/testi/12-380.webp 380w, images/opt/testi/12-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/13.png": { fallback: "images/opt/testi/13-760.jpg", srcset: "images/opt/testi/13-380.webp 380w, images/opt/testi/13-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/14.png": { fallback: "images/opt/testi/14-760.jpg", srcset: "images/opt/testi/14-380.webp 380w, images/opt/testi/14-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/15.png": { fallback: "images/opt/testi/15-760.jpg", srcset: "images/opt/testi/15-380.webp 380w, images/opt/testi/15-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/16.png": { fallback: "images/opt/testi/16-760.jpg", srcset: "images/opt/testi/16-380.webp 380w, images/opt/testi/16-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/17.png": { fallback: "images/opt/testi/17-760.jpg", srcset: "images/opt/testi/17-380.webp 380w, images/opt/testi/17-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/18.png": { fallback: "images/opt/testi/18-760.jpg", srcset: "images/opt/testi/18-380.webp 380w, images/opt/testi/18-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/19.png": { fallback: "images/opt/testi/19-760.jpg", srcset: "images/opt/testi/19-380.webp 380w, images/opt/testi/19-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/2.png": { fallback: "images/opt/testi/2-760.jpg", srcset: "images/opt/testi/2-380.webp 380w, images/opt/testi/2-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/20.png": { fallback: "images/opt/testi/20-760.jpg", srcset: "images/opt/testi/20-380.webp 380w, images/opt/testi/20-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/21.png": { fallback: "images/opt/testi/21-760.jpg", srcset: "images/opt/testi/21-380.webp 380w, images/opt/testi/21-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/22.png": { fallback: "images/opt/testi/22-760.jpg", srcset: "images/opt/testi/22-380.webp 380w, images/opt/testi/22-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/23.png": { fallback: "images/opt/testi/23-760.jpg", srcset: "images/opt/testi/23-380.webp 380w, images/opt/testi/23-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/24.png": { fallback: "images/opt/testi/24-760.jpg", srcset: "images/opt/testi/24-380.webp 380w, images/opt/testi/24-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/25.png": { fallback: "images/opt/testi/25-760.jpg", srcset: "images/opt/testi/25-380.webp 380w, images/opt/testi/25-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/26.png": { fallback: "images/opt/testi/26-760.jpg", srcset: "images/opt/testi/26-380.webp 380w, images/opt/testi/26-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/27.png": { fallback: "images/opt/testi/27-760.jpg", srcset: "images/opt/testi/27-380.webp 380w, images/opt/testi/27-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/28.png": { fallback: "images/opt/testi/28-760.jpg", srcset: "images/opt/testi/28-380.webp 380w, images/opt/testi/28-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/29.png": { fallback: "images/opt/testi/29-760.jpg", srcset: "images/opt/testi/29-380.webp 380w, images/opt/testi/29-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/3.png": { fallback: "images/opt/testi/3-760.jpg", srcset: "images/opt/testi/3-380.webp 380w, images/opt/testi/3-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/30.png": { fallback: "images/opt/testi/30-760.jpg", srcset: "images/opt/testi/30-380.webp 380w, images/opt/testi/30-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/31.png": { fallback: "images/opt/testi/31-760.jpg", srcset: "images/opt/testi/31-380.webp 380w, images/opt/testi/31-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/32.png": { fallback: "images/opt/testi/32-760.jpg", srcset: "images/opt/testi/32-380.webp 380w, images/opt/testi/32-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/33.png": { fallback: "images/opt/testi/33-760.jpg", srcset: "images/opt/testi/33-380.webp 380w, images/opt/testi/33-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/34.png": { fallback: "images/opt/testi/34-760.jpg", srcset: "images/opt/testi/34-380.webp 380w, images/opt/testi/34-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/35.png": { fallback: "images/opt/testi/35-760.jpg", srcset: "images/opt/testi/35-380.webp 380w, images/opt/testi/35-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/36.png": { fallback: "images/opt/testi/36-760.jpg", srcset: "images/opt/testi/36-380.webp 380w, images/opt/testi/36-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/37.png": { fallback: "images/opt/testi/37-760.jpg", srcset: "images/opt/testi/37-380.webp 380w, images/opt/testi/37-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/38.png": { fallback: "images/opt/testi/38-760.jpg", srcset: "images/opt/testi/38-380.webp 380w, images/opt/testi/38-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/39.png": { fallback: "images/opt/testi/39-760.jpg", srcset: "images/opt/testi/39-380.webp 380w, images/opt/testi/39-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/4.png": { fallback: "images/opt/testi/4-760.jpg", srcset: "images/opt/testi/4-380.webp 380w, images/opt/testi/4-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/40.png": { fallback: "images/opt/testi/40-760.jpg", srcset: "images/opt/testi/40-380.webp 380w, images/opt/testi/40-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/41.png": { fallback: "images/opt/testi/41-760.jpg", srcset: "images/opt/testi/41-380.webp 380w, images/opt/testi/41-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/42.png": { fallback: "images/opt/testi/42-760.jpg", srcset: "images/opt/testi/42-380.webp 380w, images/opt/testi/42-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/43.png": { fallback: "images/opt/testi/43-760.jpg", srcset: "images/opt/testi/43-380.webp 380w, images/opt/testi/43-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/44.png": { fallback: "images/opt/testi/44-760.jpg", srcset: "images/opt/testi/44-380.webp 380w, images/opt/testi/44-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/5.png": { fallback: "images/opt/testi/5-760.jpg", srcset: "images/opt/testi/5-380.webp 380w, images/opt/testi/5-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/6.png": { fallback: "images/opt/testi/6-760.jpg", srcset: "images/opt/testi/6-380.webp 380w, images/opt/testi/6-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/7.png": { fallback: "images/opt/testi/7-760.jpg", srcset: "images/opt/testi/7-380.webp 380w, images/opt/testi/7-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/8.png": { fallback: "images/opt/testi/8-760.jpg", srcset: "images/opt/testi/8-380.webp 380w, images/opt/testi/8-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 },
+  "images/testi/9.png": { fallback: "images/opt/testi/9-760.jpg", srcset: "images/opt/testi/9-380.webp 380w, images/opt/testi/9-760.webp 760w", sizes: "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw", width: 760, height: 760 }
+};

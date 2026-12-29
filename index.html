@@ -15,13 +15,16 @@
   <meta property="og:description" content="Family-made creamy baked mac &amp; comforting lasagna in Alfonso, Cavite. Made with love, worth drooling over." />
   <meta property="og:site_name" content="Drooly Macaroni" />
   <meta property="og:locale" content="en_PH" />
-  <meta property="og:image" content="images/main-image-v2.jpg" data-bind="ogImage" />
+  <meta property="og:image" content="https://droolymacaroni.com/images/opt/hero-og.jpg" data-bind="ogImage" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Drooly Macaroni | Baked Mac &amp; Lasagna in Alfonso, Cavite" />
   <meta name="twitter:description" content="Family-made creamy baked mac &amp; comforting lasagna in Alfonso, Cavite." />
-  <meta name="twitter:image" content="images/main-image-v2.jpg" data-bind="ogImage" />
+  <meta name="twitter:image" content="https://droolymacaroni.com/images/opt/hero-og.jpg" data-bind="ogImage" />
+
+  <!-- Hero (LCP): start the WebP download before CSS/JS parse -->
+  <link rel="preload" as="image" type="image/webp" imagesrcset="images/opt/hero-640.webp 640w, images/opt/hero-1080.webp 1080w, images/opt/hero-1600.webp 1600w" imagesizes="(min-width: 980px) 500px, (min-width: 760px) 45vw, 92vw" fetchpriority="high" />
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/favicon.png" />
@@ -59,7 +62,10 @@
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="Drooly Macaroni home">
-        <img class="brand-logo" src="images/main-logo.png" alt="Drooly Macaroni" width="260" height="143" />
+        <picture>
+          <source type="image/webp" srcset="images/opt/logo-260.webp 260w, images/opt/logo-390.webp 390w, images/opt/logo-520.webp 520w" sizes="260px" />
+          <img src="images/opt/logo-520.png" class="brand-logo" alt="Drooly Macaroni" width="520" height="368" decoding="async" />
+        </picture>
         <span class="brand-name sr-only" data-bind="brandName">Drooly Macaroni</span>
       </a>
 
@@ -96,7 +102,10 @@
           <ul class="hero-badges" data-bind="heroBadges"><!-- populated by JS --></ul>
         </div>
         <div class="hero-media">
-          <img src="images/main-image-v2.jpg" alt="A tray of Drooly Macaroni's signature baked macaroni and cheese, golden and bubbly, served in a foil tray." data-bind="heroImage" width="1280" height="1319" loading="eager" fetchpriority="high" />
+          <picture>
+            <source type="image/webp" srcset="images/opt/hero-640.webp 640w, images/opt/hero-1080.webp 1080w, images/opt/hero-1600.webp 1600w" sizes="(min-width: 980px) 500px, (min-width: 760px) 45vw, 92vw" data-bind="heroImageSrc" />
+            <img src="images/opt/hero-1600.jpg" alt="A tray of Drooly Macaroni's signature baked macaroni and cheese, golden and bubbly, served in a foil tray." data-bind="heroImage" width="1600" height="1600" loading="eager" fetchpriority="high" decoding="async" />
+          </picture>
         </div>
       </div>
     </section>
@@ -119,7 +128,7 @@
             <article class="product-card">
               <div class="product-media">
                 <span class="product-tag">Bakedmac</span>
-                <img src="images/bakemac-tray-new.png" alt="Drooly Macaroni baked mac — creamy cheesy pasta with golden top, baked in a foil tray." loading="lazy" />
+                <img src="images/opt/bakemac-tray-1200.jpg" width="1200" height="1200" alt="Drooly Macaroni baked mac — creamy cheesy pasta with golden top, baked in a foil tray." loading="lazy" />
               </div>
               <div class="product-body">
                 <h3>Bakedmac</h3>
@@ -129,7 +138,7 @@
             <article class="product-card">
               <div class="product-media">
                 <span class="product-tag">Lasagna</span>
-                <img src="images/lasagna-tray-new.png" alt="Drooly Macaroni lasagna — layered pasta with red sauce and melted cheese, in a foil tray." loading="lazy" />
+                <img src="images/opt/lasagna-tray-1200.jpg" width="1200" height="1200" alt="Drooly Macaroni lasagna — layered pasta with red sauce and melted cheese, in a foil tray." loading="lazy" />
               </div>
               <div class="product-body">
                 <h3>Lasagna</h3>
@@ -164,7 +173,10 @@
     <section class="about section" id="about">
       <div class="container about-inner">
         <div class="about-media">
-          <img src="images/about-us.png" alt="Drooly Macaroni mascot — from original sketch to artistic interpretation by Kien Perea." class="about-graphic" width="1200" height="675" loading="lazy" />
+          <picture>
+            <source type="image/webp" srcset="images/opt/about-us-560.webp 560w, images/opt/about-us-1120.webp 1120w" sizes="(min-width: 980px) 526px, (min-width: 760px) 46vw, 92vw" />
+            <img src="images/opt/about-us-1120.jpg" class="about-graphic" alt="Drooly Macaroni mascot — from original sketch to artistic interpretation by Kien Perea." width="1120" height="792" loading="lazy" decoding="async" />
+          </picture>
         </div>
         <div class="about-copy">
           <h2 class="section-title" data-bind="aboutTitle">From Our Family Kitchen to Yours.</h2>
@@ -213,7 +225,10 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img class="footer-logo" src="images/main-logo.png" alt="Drooly Macaroni" />
+        <picture>
+          <source type="image/webp" srcset="images/opt/logo-260.webp 260w, images/opt/logo-390.webp 390w, images/opt/logo-520.webp 520w" sizes="260px" />
+          <img src="images/opt/logo-520.png" class="footer-logo" alt="Drooly Macaroni" width="520" height="368" loading="lazy" decoding="async" />
+        </picture>
       </div>
       <nav class="footer-col" aria-label="Footer">
         <h3 class="footer-heading">Explore</h3>
