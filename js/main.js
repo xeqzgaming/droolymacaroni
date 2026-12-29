@@ -9,6 +9,37 @@
   var D = window.SITE_DATA;
   if (!D) { console.error("SITE_DATA not found"); return; }
 
+  /* Optimized image manifest (see images/opt/manifest.json + site-data.js). */
+  var IMAGES = window.IMAGE_MANIFEST || {};
+
+  /* Build a responsive <picture>: WebP srcset + one fallback file.
+     Images without a manifest entry degrade to a plain <img>. */
+  function createImage(src, alt, cls, eager) {
+    var m = IMAGES[src];
+    var img = document.createElement("img");
+    img.src = m ? m.fallback : src;
+    img.alt = alt || "";
+    if (cls) { img.className = cls; }
+    if (m) { img.width = m.width; img.height = m.height; }
+    if (eager) {
+      img.loading = "eager";
+      img.fetchPriority = "high";
+    } else {
+      img.loading = "lazy";
+    }
+    img.decoding = "async";
+    if (!m) { return img; }
+
+    var picture = document.createElement("picture");
+    var source = document.createElement("source");
+    source.type = "image/webp";
+    source.srcset = m.srcset;
+    source.sizes = m.sizes;
+    picture.appendChild(source);
+    picture.appendChild(img);
+    return picture;
+  }
+
   /* ---------- Value resolver: map a bind key -> value ---------- */
   function resolve(key) {
     switch (key) {
@@ -23,6 +54,7 @@
       case "heroSecondaryHref": return D.hero.secondaryCta.href;
       case "heroSecondaryLabel":return D.hero.secondaryCta.label;
       case "heroImage":         return D.hero.image;
+      case "heroImageSrc":      return D.hero.image;   // <source srcset> for the hero
       case "productsTitle":     return D.products.sectionTitle;
       case "productsSubtitle":  return D.products.sectionSubtitle;
       case "pricingTitle":      return D.pricing.title;
@@ -51,7 +83,7 @@
       case "orderNavHref":      return D.orderNavHref;
       case "orderNavLabel":     return D.orderNavLabel;
       case "canonical":         return D.contact.canonicalUrl;
-      case "ogImage":           return D.hero.image;
+      case "ogImage":           return D.hero.ogImage || D.hero.image;
       default:                  return "";
     }
   }
@@ -111,11 +143,9 @@
 
       var media = document.createElement("div");
       media.className = "product-media";
-      var img = document.createElement("img");
-      img.src = p.image;
-      img.alt = p.imageAlt || (p.name + " from Drooly Macaroni");
-      img.loading = "lazy";
-      media.appendChild(img);
+      media.appendChild(
+        createImage(p.image, p.imageAlt || (p.name + " from Drooly Macaroni"))
+      );
 
       var tag = document.createElement("span");
       tag.className = "product-tag";
@@ -144,11 +174,9 @@
 
       var media = document.createElement("div");
       media.className = "product-media";
-      var img = document.createElement("img");
-      img.src = it.image;
-      img.alt = it.imageAlt || (it.product + " " + it.size + " from Drooly Macaroni");
-      img.loading = "lazy";
-      media.appendChild(img);
+      media.appendChild(
+        createImage(it.image, it.imageAlt || (it.product + " " + it.size + " from Drooly Macaroni"))
+      );
 
       var tag = document.createElement("span");
       tag.className = "product-tag";
@@ -232,13 +260,7 @@
       var li = document.createElement("li");
       li.className = "testimonial-card reveal";
 
-      var img = document.createElement("img");
-      img.className = "testimonial-photo";
-      img.src = it.image;
-      img.alt = "Review from " + it.name;
-      img.loading = "lazy";
-      img.decoding = "async";
-      li.appendChild(img);
+      li.appendChild(createImage(it.image, "Review from " + it.name, "testimonial-photo"));
 
       grid.appendChild(li);
     });
@@ -270,7 +292,13 @@
       } else if (el.tagName === "META") {
         el.setAttribute("content", resolve(key));
       } else if (el.tagName === "IMG") {
-        el.src = resolve(key);
+        var src = resolve(key);
+        var m = IMAGES[src];
+        el.src = m ? m.fallback : src;
+        if (m) { el.width = m.width; el.height = m.height; }
+      } else if (el.tagName === "SOURCE") {
+        var sm = IMAGES[resolve(key)];
+        if (sm) { el.srcset = sm.srcset; el.sizes = sm.sizes; }
       } else {
         el.textContent = resolve(key);
       }

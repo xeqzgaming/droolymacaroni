@@ -1,0 +1,464 @@
+{
+  "__og": {
+    "fallback": "images/opt/hero-og.jpg"
+  },
+  "images/about-us.png": {
+    "bytes_webp_2x": 55666,
+    "fallback": "images/opt/about-us-1120.jpg",
+    "height": 792,
+    "ratio": 1.4141,
+    "sizes": "(min-width: 980px) 526px, (min-width: 760px) 46vw, 92vw",
+    "webp_srcset": "images/opt/about-us-560.webp 560w, images/opt/about-us-1120.webp 1120w",
+    "width": 1120
+  },
+  "images/bakemac-tray-new.png": {
+    "bytes_webp_2x": 150716,
+    "fallback": "images/opt/bakemac-tray-1200.jpg",
+    "height": 1200,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 534px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/bakemac-tray-400.webp 400w, images/opt/bakemac-tray-800.webp 800w, images/opt/bakemac-tray-1200.webp 1200w",
+    "width": 1200
+  },
+  "images/bakemac-tub-new.png": {
+    "bytes_webp_2x": 93564,
+    "fallback": "images/opt/bakemac-tub-1200.jpg",
+    "height": 1200,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 534px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/bakemac-tub-400.webp 400w, images/opt/bakemac-tub-800.webp 800w, images/opt/bakemac-tub-1200.webp 1200w",
+    "width": 1200
+  },
+  "images/lasagna-tray-new.png": {
+    "bytes_webp_2x": 167566,
+    "fallback": "images/opt/lasagna-tray-1200.jpg",
+    "height": 1200,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 534px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/lasagna-tray-400.webp 400w, images/opt/lasagna-tray-800.webp 800w, images/opt/lasagna-tray-1200.webp 1200w",
+    "width": 1200
+  },
+  "images/lasagna-tub-new.png": {
+    "bytes_webp_2x": 73448,
+    "fallback": "images/opt/lasagna-tub-1200.jpg",
+    "height": 1200,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 534px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/lasagna-tub-400.webp 400w, images/opt/lasagna-tub-800.webp 800w, images/opt/lasagna-tub-1200.webp 1200w",
+    "width": 1200
+  },
+  "images/main-image-v2.jpg": {
+    "bytes_webp_2x": 235738,
+    "fallback": "images/opt/hero-1600.jpg",
+    "height": 1600,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 500px, (min-width: 760px) 45vw, 92vw",
+    "webp_srcset": "images/opt/hero-640.webp 640w, images/opt/hero-1080.webp 1080w, images/opt/hero-1600.webp 1600w",
+    "width": 1600
+  },
+  "images/main-logo.png": {
+    "bytes_webp_2x": 29234,
+    "fallback": "images/opt/logo-520.png",
+    "height": 368,
+    "ratio": 1.413,
+    "sizes": "(min-width: 480px) 215px, 190px",
+    "webp_srcset": "images/opt/logo-260.webp 260w, images/opt/logo-390.webp 390w, images/opt/logo-520.webp 520w",
+    "width": 520
+  },
+  "images/testi/1.png": {
+    "bytes_webp_2x": 29710,
+    "fallback": "images/opt/testi/1-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/1-380.webp 380w, images/opt/testi/1-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/10.png": {
+    "bytes_webp_2x": 21762,
+    "fallback": "images/opt/testi/10-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/10-380.webp 380w, images/opt/testi/10-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/11.png": {
+    "bytes_webp_2x": 30410,
+    "fallback": "images/opt/testi/11-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/11-380.webp 380w, images/opt/testi/11-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/12.png": {
+    "bytes_webp_2x": 25606,
+    "fallback": "images/opt/testi/12-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/12-380.webp 380w, images/opt/testi/12-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/13.png": {
+    "bytes_webp_2x": 17286,
+    "fallback": "images/opt/testi/13-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/13-380.webp 380w, images/opt/testi/13-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/14.png": {
+    "bytes_webp_2x": 24866,
+    "fallback": "images/opt/testi/14-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/14-380.webp 380w, images/opt/testi/14-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/15.png": {
+    "bytes_webp_2x": 28532,
+    "fallback": "images/opt/testi/15-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/15-380.webp 380w, images/opt/testi/15-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/16.png": {
+    "bytes_webp_2x": 23156,
+    "fallback": "images/opt/testi/16-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/16-380.webp 380w, images/opt/testi/16-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/17.png": {
+    "bytes_webp_2x": 20008,
+    "fallback": "images/opt/testi/17-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/17-380.webp 380w, images/opt/testi/17-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/18.png": {
+    "bytes_webp_2x": 25938,
+    "fallback": "images/opt/testi/18-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/18-380.webp 380w, images/opt/testi/18-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/19.png": {
+    "bytes_webp_2x": 23368,
+    "fallback": "images/opt/testi/19-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/19-380.webp 380w, images/opt/testi/19-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/2.png": {
+    "bytes_webp_2x": 28344,
+    "fallback": "images/opt/testi/2-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/2-380.webp 380w, images/opt/testi/2-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/20.png": {
+    "bytes_webp_2x": 27942,
+    "fallback": "images/opt/testi/20-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/20-380.webp 380w, images/opt/testi/20-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/21.png": {
+    "bytes_webp_2x": 30758,
+    "fallback": "images/opt/testi/21-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/21-380.webp 380w, images/opt/testi/21-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/22.png": {
+    "bytes_webp_2x": 28306,
+    "fallback": "images/opt/testi/22-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/22-380.webp 380w, images/opt/testi/22-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/23.png": {
+    "bytes_webp_2x": 27852,
+    "fallback": "images/opt/testi/23-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/23-380.webp 380w, images/opt/testi/23-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/24.png": {
+    "bytes_webp_2x": 21398,
+    "fallback": "images/opt/testi/24-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/24-380.webp 380w, images/opt/testi/24-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/25.png": {
+    "bytes_webp_2x": 27174,
+    "fallback": "images/opt/testi/25-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/25-380.webp 380w, images/opt/testi/25-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/26.png": {
+    "bytes_webp_2x": 20924,
+    "fallback": "images/opt/testi/26-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/26-380.webp 380w, images/opt/testi/26-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/27.png": {
+    "bytes_webp_2x": 18170,
+    "fallback": "images/opt/testi/27-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/27-380.webp 380w, images/opt/testi/27-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/28.png": {
+    "bytes_webp_2x": 29340,
+    "fallback": "images/opt/testi/28-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/28-380.webp 380w, images/opt/testi/28-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/29.png": {
+    "bytes_webp_2x": 21836,
+    "fallback": "images/opt/testi/29-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/29-380.webp 380w, images/opt/testi/29-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/3.png": {
+    "bytes_webp_2x": 18764,
+    "fallback": "images/opt/testi/3-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/3-380.webp 380w, images/opt/testi/3-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/30.png": {
+    "bytes_webp_2x": 29250,
+    "fallback": "images/opt/testi/30-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/30-380.webp 380w, images/opt/testi/30-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/31.png": {
+    "bytes_webp_2x": 34978,
+    "fallback": "images/opt/testi/31-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/31-380.webp 380w, images/opt/testi/31-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/32.png": {
+    "bytes_webp_2x": 17700,
+    "fallback": "images/opt/testi/32-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/32-380.webp 380w, images/opt/testi/32-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/33.png": {
+    "bytes_webp_2x": 24222,
+    "fallback": "images/opt/testi/33-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/33-380.webp 380w, images/opt/testi/33-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/34.png": {
+    "bytes_webp_2x": 31598,
+    "fallback": "images/opt/testi/34-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/34-380.webp 380w, images/opt/testi/34-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/35.png": {
+    "bytes_webp_2x": 25134,
+    "fallback": "images/opt/testi/35-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/35-380.webp 380w, images/opt/testi/35-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/36.png": {
+    "bytes_webp_2x": 20278,
+    "fallback": "images/opt/testi/36-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/36-380.webp 380w, images/opt/testi/36-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/37.png": {
+    "bytes_webp_2x": 16734,
+    "fallback": "images/opt/testi/37-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/37-380.webp 380w, images/opt/testi/37-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/38.png": {
+    "bytes_webp_2x": 28618,
+    "fallback": "images/opt/testi/38-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/38-380.webp 380w, images/opt/testi/38-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/39.png": {
+    "bytes_webp_2x": 25770,
+    "fallback": "images/opt/testi/39-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/39-380.webp 380w, images/opt/testi/39-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/4.png": {
+    "bytes_webp_2x": 27368,
+    "fallback": "images/opt/testi/4-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/4-380.webp 380w, images/opt/testi/4-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/40.png": {
+    "bytes_webp_2x": 16686,
+    "fallback": "images/opt/testi/40-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/40-380.webp 380w, images/opt/testi/40-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/41.png": {
+    "bytes_webp_2x": 28714,
+    "fallback": "images/opt/testi/41-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/41-380.webp 380w, images/opt/testi/41-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/42.png": {
+    "bytes_webp_2x": 32036,
+    "fallback": "images/opt/testi/42-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/42-380.webp 380w, images/opt/testi/42-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/43.png": {
+    "bytes_webp_2x": 20090,
+    "fallback": "images/opt/testi/43-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/43-380.webp 380w, images/opt/testi/43-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/44.png": {
+    "bytes_webp_2x": 22152,
+    "fallback": "images/opt/testi/44-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/44-380.webp 380w, images/opt/testi/44-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/5.png": {
+    "bytes_webp_2x": 20084,
+    "fallback": "images/opt/testi/5-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/5-380.webp 380w, images/opt/testi/5-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/6.png": {
+    "bytes_webp_2x": 37346,
+    "fallback": "images/opt/testi/6-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/6-380.webp 380w, images/opt/testi/6-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/7.png": {
+    "bytes_webp_2x": 25366,
+    "fallback": "images/opt/testi/7-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/7-380.webp 380w, images/opt/testi/7-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/8.png": {
+    "bytes_webp_2x": 21922,
+    "fallback": "images/opt/testi/8-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/8-380.webp 380w, images/opt/testi/8-760.webp 760w",
+    "width": 760
+  },
+  "images/testi/9.png": {
+    "bytes_webp_2x": 29428,
+    "fallback": "images/opt/testi/9-760.jpg",
+    "height": 760,
+    "ratio": 1.0,
+    "sizes": "(min-width: 980px) 351px, (min-width: 760px) 47vw, 92vw",
+    "webp_srcset": "images/opt/testi/9-380.webp 380w, images/opt/testi/9-760.webp 760w",
+    "width": 760
+  }
+}
